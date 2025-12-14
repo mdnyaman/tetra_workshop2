@@ -1,0 +1,16 @@
+{
+  "name": "ROS2 Humble",
+  "image": "ros:humble",
+  "runArgs": [
+    "--net=host"
+  ],
+  "workspaceFolder": "/root/tetra_workshop2",
+  "mounts": [
+    "source=${localWorkspaceFolder},target=/root/tetra_workshop2,type=bind"
+  ],
+  "postCreateCommand": "apt update && apt install -y python3-colcon-common-extensions",
+  "extensions": [
+    "ms-iot.vscode-ros",
+    "ms-python.python"
+  ]
+}
